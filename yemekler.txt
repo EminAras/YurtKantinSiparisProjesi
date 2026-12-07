@@ -1,0 +1,14 @@
+1|🍔 Hamburger|100.0|True|e228468b600e4d2b91271984878c8f52.jpg
+2|🍕 Karışık Pizza (dilim)|40.0|True|731012ebdbed4f44b1b3ce8057995296.jpg
+3|🥪 Kaşarlı Tost|45.0|True|fea4526e3b9e4b0684136fd9d55a2f69.jpg
+4|🌭 Sosisli Sandviç|75.0|True|c570468e064c4d5ea0efbeb80f8e8026.jpg
+5|🍟 Patates Kızartması|20.0|True|79ae7bcbb6ae43659276887d5dd3f2b3.jpg
+6|🌯 Tavuk Dürüm|90.0|True|833bab430be04c3aa82b1b9f39414b60.jpg
+7|🍝 Makarna|30.0|True|042b76ef0dd44570857a1f2bea1b8968.jpg
+8|🥗 Çoban Salata|25.0|True|992f38b21fdb403f90bbd702f10f16a6.jpg
+9|🥤 Kola|35.0|True|3141188d875445b7800fa122c72e96dd.jpg
+10|🥛 Ayran|20.0|True|dc544fb569044b2cb9445c006538fc76.jpg
+11|☕ Çay|10.0|True|4329e48d5b034cb2b3dd5e2a2e054ee8.jpg
+12|🍫 Çikolatalı Gofret|20.0|True|9b3fc5706a1c4cbbbb2cd43a315c8fc1.jpg
+13|🍰 Sütlü Tatlı|55.0|True|b2df3f65853f4a93a601e1c398cd5d56.jpg
+14|🍦 Dondurma (stokta yok testi)|65.0|False|ae6b8a0c97f74cbeb86afc008ec3ba1a.jpg

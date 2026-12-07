@@ -1,0 +1,23 @@
+[
+  {
+    "HesapNo": 0,
+    "TelNo": "05551112233",
+    "Bakiye": 2000.0,
+    "KullaniciAdi": "U\u011Fur Temel",
+    "Sifre": "1234"
+  },
+  {
+    "HesapNo": 1,
+    "TelNo": "ARAS",
+    "Bakiye": 0,
+    "KullaniciAdi": "emin",
+    "Sifre": "1"
+  },
+  {
+    "HesapNo": 2,
+    "TelNo": "05360871407",
+    "Bakiye": 0,
+    "KullaniciAdi": "eminhan",
+    "Sifre": "11235813"
+  }
+]
